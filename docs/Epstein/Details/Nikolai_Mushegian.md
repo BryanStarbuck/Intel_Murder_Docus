@@ -1,4 +1,5 @@
 ---
+canonical_url: "https://intelligencemurders.com/intelligence-service-murders/Details/Nikolai_Mushegian/"
 title: "Nikolai Mushegian"
 description: "MakerDAO co-founder and crypto pioneer who tweeted about a CIA/Mossad sex trafficking ring in Puerto Rico hours before drowning at age 29."
 keywords: ["Nikolai Mushegian", "Jeffrey Epstein", "Ghislaine Maxwell", "sex trafficking", "blackmail", "elite trafficking ring", "Epstein network", "suspicious death", "intelligence murder", "cover-up"]

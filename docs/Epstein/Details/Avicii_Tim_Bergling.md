@@ -144,7 +144,7 @@ These narratives originate in X communities and are not independently verified. 
 - [Chester Bennington](Chester_Bennington.md) — July 2017 death, two months after Cornell; hanging
 - [Anthony Bourdain](Anthony_Bourdain.md) — June 2018 death, weeks after Avicii; hanging
 - [Kate Spade](Kate_Spade.md) — June 2018 death, same week as Bourdain; hanging
-- [Isaac Kappy](Isaac_Kappy.md) — Openly accused Hollywood figures of child trafficking; died 2019
+- [Isaac Kappy](/intelligence-service-murders/Details/Isaac_Kappy/) — Openly accused Hollywood figures of child trafficking; died 2019
 - [Monica Petersen](Monica_Petersen.md) — Investigating trafficking in Haiti; died 2016
 - [LeRoi Moore](LeRoi_Moore.md) — Original co-developer of the *Silent Children* documentary; died 2008
 
@@ -152,7 +152,7 @@ These narratives originate in X communities and are not independently verified. 
 
 - [Chris Cornell](Chris_Cornell.md): Billionaire rockstar who donated millions to find missing children. Found hanged in Detroit hotel room at 52.
 - [Chester Bennington](Chester_Bennington.md): Linkin Park frontman and alleged trafficking investigation participant. Died on Chris Cornell's birthday.
-- [Isaac Kappy](Isaac_Kappy.md): Actor who publicly named celebrities as pedophiles. Forced off a bridge and killed at 42.
+- [Isaac Kappy](/intelligence-service-murders/Details/Isaac_Kappy/): Actor who publicly named celebrities as pedophiles. Forced off a bridge and killed at 42.
 - [Monica Petersen](Monica_Petersen.md): Human trafficking researcher investigating Clinton Foundation connections in Haiti. Died alone at 30.
 
 ## Sources

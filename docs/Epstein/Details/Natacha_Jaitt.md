@@ -235,7 +235,7 @@ While Jaitt's accusations focused on Argentine figures rather than Epstein speci
 - [Sabrina Bittencourt](Sabrina_Bittencourt.md) — Exposed John of God's baby-selling operation; died in hiding in Barcelona, same month as Jaitt
 - [Tracy Twyman](Tracy_Twyman.md) — Researcher who continued trafficking investigation, left dead man's switch recording, found hanged
 - [Deborah Jeane Palfrey](Deborah_Jeane_Palfrey.md) — "DC Madam" who told multiple people she would never hang herself; found hanged 16 days after conviction
-- [Isaac Kappy](Isaac_Kappy.md) — Hollywood actor who named pedophiles and said "if I die, it wasn't suicide"; fell from a bridge May 2019
+- [Isaac Kappy](/intelligence-service-murders/Details/Isaac_Kappy/) — Hollywood actor who named pedophiles and said "if I die, it wasn't suicide"; fell from a bridge May 2019
 - [Nancy Schaefer](Nancy_Schaefer.mdx) — Georgia senator who published full report on CPS corruption; killed 2010
 - [Janet Ossebaard](Janet_Ossebaard.md) — Dutch filmmaker behind trafficking documentary "Fall of the Cabal"; said she'd never commit suicide, found dead 2023
 

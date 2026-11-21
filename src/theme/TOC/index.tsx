@@ -191,7 +191,7 @@ const people: Person[] = [
   },
   {
     name: "Aaron Swartz",
-    path: "/epstein-murders/Details/Aaron_Swartz",
+    path: "/intelligence-service-murders/Details/Aaron_Swartz/",
     blurb: "Age 26. Reddit co-founder. Found hanged. MIT prosecuted him while secretly taking $850,000 from Epstein. His father: \"He was killed by the government.\"",
   },
   {
@@ -226,7 +226,7 @@ const people: Person[] = [
   },
   {
     name: "Diana Spencer",
-    path: "/epstein-murders/Details/Diana_Spencer",
+    path: "/intelligence-service-murders/Details/Diana_Spencer/",
     blurb: "Age 36. Mother of William and Harry. Wrote a note predicting \"an accident in my car.\" All tunnel cameras offline that night. Inquest jury: \"unlawful killing.\"",
   },
   {
@@ -326,7 +326,7 @@ const people: Person[] = [
   },
   {
     name: "Isaac Kappy",
-    path: "/epstein-murders/Details/Isaac_Kappy",
+    path: "/intelligence-service-murders/Details/Isaac_Kappy/",
     blurb: "Age 42. Accused Hollywood figures of pedophilia. Claimed hacked Epstein files. Fell from Arizona bridge exactly 60 days before Epstein's arrest. \"If I die, it wasn't suicide.\"",
   },
   {
@@ -361,7 +361,7 @@ const people: Person[] = [
   },
   {
     name: "Seth Rich",
-    path: "/epstein-murders/Details/Seth_Rich",
+    path: "/intelligence-service-murders/Details/Seth_Rich/",
     blurb: "Age 27. DNC staffer. Shot twice in the back at 4 AM walking home in DC. Nothing stolen\u2014wallet, watch, phone all left. Murder unsolved nearly a decade later.",
   },
   {

@@ -187,7 +187,7 @@ Following Salling's death, a cluster of posts on X.com (formerly Twitter) circul
 - [Deborah Jeane Palfrey](Deborah_Jeane_Palfrey.md) — "DC Madam" found hanged before sentencing after saying she would never kill herself
 - [Chester Bennington](Chester_Bennington.md) — Musician found hanged; allegedly connected to child trafficking documentary
 - [Chris Cornell](Chris_Cornell.md) — Musician found hanged; ran foundation fighting child trafficking
-- [Isaac Kappy](Isaac_Kappy.md) — Actor who publicly named Hollywood pedophiles, fell from a bridge
+- [Isaac Kappy](/intelligence-service-murders/Details/Isaac_Kappy/) — Actor who publicly named Hollywood pedophiles, fell from a bridge
 - [Avicii (Tim Bergling)](Avicii_Tim_Bergling.md) — Musician who died after creating trafficking-awareness content
 - [Hayden Panettiere](Hayden_Panettiere.mdx) — actress who alleged industry grooming and assault in a May 2026 memoir; found dead at 36 three months later, cause pending
 - [Hollywood and the Entertainment Industry](../other/groups/hollywood_entertainment_industry.md) — group page for alleged exploitation networks in film, television, and music
@@ -195,7 +195,7 @@ Following Salling's death, a cluster of posts on X.com (formerly Twitter) circul
 ## Other Shocking Stories
 
 - [Chester Bennington](Chester_Bennington.md): Close friend of Chris Cornell. Same cause of death. Died on Cornell's birthday. Two months apart.
-- [Isaac Kappy](Isaac_Kappy.md): Actor publicly named Hollywood figures as pedophiles. Pushed off a bridge in Arizona at 42.
+- [Isaac Kappy](/intelligence-service-murders/Details/Isaac_Kappy/): Actor publicly named Hollywood figures as pedophiles. Pushed off a bridge in Arizona at 42.
 - [Jeffrey Epstein](Jeffrey_Epstein.md): Financier running a 30-year trafficking and blackmail operation. Hanged in federal custody before trial.
 - [Jean-Luc Brunel](Jean_Luc_Brunel.md): Modeling agent who allegedly recruited girls for Epstein. Found hanged in Paris, awaiting trial.
 

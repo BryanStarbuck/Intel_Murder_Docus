@@ -17,14 +17,26 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          # Full history: sitemap <lastmod> and "Last updated" come from each file's last
+          # git commit. A shallow clone stamps EVERY page with the latest commit date, and
+          # Google ignores lastmod on sites where it is always the same.
+          fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 22
+          cache: npm
       - run: npm ci
       - run: npm run build
         env:
           DOCUSAURUS_URL: ${{ vars.DOCUSAURUS_URL }}
           DOCUSAURUS_BASE_URL: ${{ vars.DOCUSAURUS_BASE_URL }}
+      - name: Check build for SEO regressions
+        run: |
+          test -f build/sitemap.xml
+          ! grep -q 'localhost\|127\.0\.0\.1' build/sitemap.xml
+          grep -q 'rel=canonical href=https://intelligencemurders.com/epstein-murders/Details/Virginia_Giuffre/' build/epstein-murders/Details/Virginia_Giuffre/index.html
+          ! grep -q 'property=og:url content=https://intelligencemurders.com/ ' build/epstein-murders/Details/Virginia_Giuffre/index.html
       - name: Configure AWS credentials
         uses: aws-actions/configure-aws-credentials@v4
         with:
@@ -35,3 +47,18 @@ jobs:
         run: aws s3 sync ./build s3://intelligencemurders-com/ --delete
       - name: Invalidate CloudFront cache
         run: aws cloudfront create-invalidation --distribution-id ${{ secrets.CLOUDFRONT_DISTRIBUTION_ID }} --paths "/*"
+      - name: Notify IndexNow (Bing, Yandex, Seznam, Naver)
+        # The key file static/5999dc149262390a48ea5f1a0205b7bf.txt proves ownership. Google does not use IndexNow
+        # (use Search Console); Bing does, and Bing also feeds DuckDuckGo, Yahoo and ChatGPT search.
+        continue-on-error: true
+        run: |
+          python3 - <<'PY'
+          import json, re, urllib.request
+          urls = re.findall(r"<loc>([^<]+)</loc>", open("build/sitemap.xml").read())
+          body = json.dumps({"host": "intelligencemurders.com", "key": "5999dc149262390a48ea5f1a0205b7bf",
+                             "keyLocation": "https://intelligencemurders.com/5999dc149262390a48ea5f1a0205b7bf.txt",
+                             "urlList": urls[:10000]}).encode()
+          req = urllib.request.Request("https://api.indexnow.org/indexnow", data=body,
+                                       headers={"Content-Type": "application/json; charset=utf-8"})
+          print("IndexNow", urllib.request.urlopen(req, timeout=30).status, len(urls), "urls")
+          PY

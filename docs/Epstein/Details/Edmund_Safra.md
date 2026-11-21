@@ -1,4 +1,5 @@
 ---
+canonical_url: "https://intelligencemurders.com/intelligence-service-murders/Details/Edmond_Safra/"
 title: "Edmond Safra"
 description: "Lebanese-Brazilian billionaire banker who died in an arson fire at his Monaco penthouse while cooperating with the FBI on Russian money laundering investigations through his Republic National Bank."
 keywords: ["Edmund Safra", "Jeffrey Epstein", "Ghislaine Maxwell", "sex trafficking", "blackmail", "elite trafficking ring", "Epstein network", "suspicious death", "intelligence murder", "cover-up"]

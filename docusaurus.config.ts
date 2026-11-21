@@ -5,9 +5,30 @@ import type * as Preset from "@docusaurus/preset-classic";
 const siteUrl = process.env.DOCUSAURUS_URL ?? "https://intelligencemurders.com";
 const baseUrl = process.env.DOCUSAURUS_BASE_URL ?? "/";
 
+// See the Epstein docs `exclude` below.
+const EPSTEIN_DUPLICATES_OF_INTEL = [
+  "Aaron_Swartz",
+  "Diana_Spencer",
+  "Isaac_Kappy",
+  "Jenny_Moore",
+  "Seth_Rich",
+];
+
+// Epstein profiles that duplicate an Intel profile but are still built. Their frontmatter
+// sets canonical_url to the Intel profile (src/theme/DocItem/Metadata), so they are kept
+// out of the sitemap: a sitemap must list only canonical URLs.
+const NON_CANONICAL_PAGES = [
+  "/epstein-murders/Details/Edmund_Safra/",
+  "/epstein-murders/Details/Gary_Webb_Journalist/",
+  "/epstein-murders/Details/Nikolai_Mushegian/",
+];
+
 const config: Config = {
-  title: "Intelligence Service Murdering Americans",
-  tagline: "",
+  // Brand suffix appended to every <title> ("Virginia Giuffre | Intelligence Murders").
+  // Kept short and matching the domain so profile titles are not truncated in Google
+  // and navigational searches for the site name match. The homepage sets its own long title.
+  title: "Intelligence Murders",
+  tagline: "Intelligence Service Murdering Americans",
   favicon: "img/favicon.ico",
 
   future: {
@@ -16,6 +37,9 @@ const config: Config = {
 
   markdown: {
     format: "detect",
+    hooks: {
+      onBrokenMarkdownLinks: "warn",
+    },
   },
 
   url: siteUrl,
@@ -25,8 +49,7 @@ const config: Config = {
   organizationName: "BryanStarbuck",
   projectName: "Intel_Murder_Docus",
 
-  onBrokenLinks: "warn",
-  onBrokenMarkdownLinks: "warn",
+  onBrokenLinks: "throw",
 
   i18n: {
     defaultLocale: "en",
@@ -70,27 +93,6 @@ const config: Config = {
     {
       tagName: 'meta',
       attributes: {
-        property: 'og:type',
-        content: 'website',
-      },
-    },
-    {
-      tagName: 'meta',
-      attributes: {
-        property: 'og:locale',
-        content: 'en_US',
-      },
-    },
-    {
-      tagName: 'meta',
-      attributes: {
-        name: 'twitter:card',
-        content: 'summary_large_image',
-      },
-    },
-    {
-      tagName: 'meta',
-      attributes: {
         name: 'twitter:site',
         content: '@HolonCitizen',
       },
@@ -109,11 +111,6 @@ const config: Config = {
         description:
           'Investigative archive documenting 250+ suspicious deaths linked to intelligence agencies (CIA, MI6, Mossad, KGB/FSB/GRU, DINA, ISI) and the Jeffrey Epstein network — journalists, scientists, activists, witnesses, and elected leaders. Sourced research, timelines, cross-references.',
         inLanguage: 'en',
-        potentialAction: {
-          '@type': 'SearchAction',
-          target: siteUrl + '/?q={search_term_string}',
-          'query-input': 'required name=search_term_string',
-        },
       }),
     },
     {
@@ -144,7 +141,15 @@ const config: Config = {
           path: "docs/Epstein",
           routeBasePath: "epstein-murders",
           sidebarPath: "./sidebarsEpstein.ts",
-          exclude: ["**/CLAUDE.md", "**/claude.md", "**/README.md", "**/README.mdx"],
+          exclude: [
+            "**/CLAUDE.md", "**/claude.md", "**/README.md", "**/README.mdx",
+            // Duplicates of Intel profiles. Deleted on 2026-05-07 (commit 4442c11, merged into the
+            // Intel profile) and accidentally re-added on 2026-06-03. cloudfront-function.js 301s
+            // these URLs to /intelligence-service-murders/Details/{Name}/, so building them only put
+            // redirecting URLs in sitemap.xml ("Page with redirect" in Search Console).
+            // Merge anything new in them into the Intel profile, then delete the files.
+            ...EPSTEIN_DUPLICATES_OF_INTEL.map((n) => `Details/${n}.md`),
+          ],
           showLastUpdateTime: true,
         },
         blog: false,
@@ -155,7 +160,7 @@ const config: Config = {
           lastmod: "date",
           changefreq: "weekly",
           priority: 0.7,
-          ignorePatterns: ["/tags/**", "/404", "/404.html", "/404/"],
+          ignorePatterns: ["/tags/**", "/404", "/404.html", "/404/", "/search/**", ...NON_CANONICAL_PAGES],
           filename: "sitemap.xml",
         },
       } satisfies Preset.Options,
@@ -179,6 +184,9 @@ const config: Config = {
   themeConfig: {
     image: "img/cover.jpeg",
     metadata: [
+      // Default for the homepage and index pages; profile pages override it with "article"
+      // in src/theme/DocItem/Metadata.
+      { property: "og:type", content: "website" },
       {
         name: "description",
         content:
@@ -189,23 +197,11 @@ const config: Config = {
         content:
           "intelligence service murders, CIA assassinations, MI6, Mossad, KGB, FSB, GRU, DINA, ISI, Jeffrey Epstein, Ghislaine Maxwell, political assassinations, journalist murders, scientist murders, Operation Condor, Church Committee, COINTELPRO, suspicious deaths, declassified documents, intelligence agencies, whistleblowers",
       },
-      { property: "og:title", content: "Intelligence Service Murdering Americans" },
-      {
-        property: "og:description",
-        content:
-          "250+ documented profiles of journalists, scientists, activists, and elected leaders killed by or connected to intelligence services and the Epstein network.",
-      },
-      { property: "og:image", content: siteUrl + "/img/cover.jpeg" },
-      { property: "og:image:alt", content: "Intelligence Murders investigation archive" },
-      { property: "og:url", content: siteUrl + "/" },
-      { name: "twitter:title", content: "Intelligence Service Murdering Americans" },
-      {
-        name: "twitter:description",
-        content:
-          "250+ documented profiles of journalists, scientists, activists, and elected leaders killed by or connected to intelligence services and the Epstein network.",
-      },
-      { name: "twitter:image", content: siteUrl + "/img/cover.jpeg" },
-      { name: "twitter:image:alt", content: "Intelligence Murders investigation archive" },
+      // NOTE: do NOT put og:url, og:title, og:description, og:image or twitter:title /
+      // twitter:description here. themeConfig.metadata is emitted on EVERY page and overrides
+      // Docusaurus's per-page values: before 2026-11-21 every profile told Google, X and
+      // Facebook that its URL was the homepage and its title was the site title.
+      // Docusaurus emits correct per-page og:url / og:title / og:description / og:image itself.
     ],
     colorMode: {
       respectPrefersColorScheme: true,
