@@ -215,7 +215,7 @@ A formal inquest into the deaths of Diana and Dodi Fayed was held at the Royal C
 - [BBC: Diana crash key questions](https://www.bbc.com/news/uk-41072997)
 - [The Guardian: Diana inquest verdict — unlawful killing](https://www.theguardian.com/uk/2008/apr/07/diana.monarchyandthemedia)
 - [@NoahsArk1000 on X (May 3, 2026)](https://x.com/NoahsArk1000/status/2050968626413363217) — clip of person described as former MI5 agent giving a personal opinion that Diana was deliberately killed; original clip attributed to @BATMAN_SPOTTED, March 2025
-- Local archive: [Princess Diana — former MI5 agent clip (40s)](/videos/2050968626413363217.mp4) (IPFS: `QmXNAhyAVsJGGgkbDuPbYBrZeS8J8bkayS37zo1XbLFeR1`)
+- Local archive: [Princess Diana — former MI5 agent clip (40s)](https://ipfs.orbitor.dev/ipfs/QmXNAhyAVsJGGgkbDuPbYBrZeS8J8bkayS37zo1XbLFeR1) ([mirror](https://gateway.pinata.cloud/ipfs/QmXNAhyAVsJGGgkbDuPbYBrZeS8J8bkayS37zo1XbLFeR1)) (IPFS: `QmXNAhyAVsJGGgkbDuPbYBrZeS8J8bkayS37zo1XbLFeR1`)
 
 *This information was built by Grok and Claude AI research.*
 

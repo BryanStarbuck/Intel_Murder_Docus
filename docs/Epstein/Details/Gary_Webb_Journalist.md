@@ -1,4 +1,5 @@
 ---
+canonical_url: "https://intelligencemurders.com/intelligence-service-murders/Details/Gary_Webb/"
 title: "Gary Webb"
 description: "Pulitzer Prize-winning investigative journalist who exposed CIA complicity in the crack cocaine epidemic, then was found dead with two gunshot wounds to the head, ruled a suicide."
 keywords: ["Gary Webb Journalist", "Jeffrey Epstein", "Ghislaine Maxwell", "sex trafficking", "blackmail", "elite trafficking ring", "Epstein network", "suspicious death", "intelligence murder", "cover-up"]

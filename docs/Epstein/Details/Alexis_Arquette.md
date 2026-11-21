@@ -107,7 +107,7 @@ Arquette, as a prominent transgender actress and member of Hollywood's LGBTQ com
 
 - **She grew up in an environment described by the family as involving physical abuse and adult misconduct.** She entered Hollywood professionally at age 12 — the exact age when the industry's exploitation of children typically begins.
 
-- **The pattern.** Arquette joins a documented pattern of Hollywood figures who were preparing to expose the industry's culture of abuse and died before they could publish. See [Isaac Kappy](Isaac_Kappy.md), [Chris Cornell](Chris_Cornell.md), [Chester Bennington](Chester_Bennington.md), and [Avicii (Tim Bergling)](Avicii_Tim_Bergling.md).
+- **The pattern.** Arquette joins a documented pattern of Hollywood figures who were preparing to expose the industry's culture of abuse and died before they could publish. See [Isaac Kappy](/intelligence-service-murders/Details/Isaac_Kappy/), [Chris Cornell](Chris_Cornell.md), [Chester Bennington](Chester_Bennington.md), and [Avicii (Tim Bergling)](Avicii_Tim_Bergling.md).
 
 ## The Counterargument
 
@@ -149,7 +149,7 @@ Arquette's death circulates actively on X (formerly Twitter) as a suspicious dea
 
 Arquette's case sits within a documented cluster of entertainment industry figures who spoke publicly about abuse, were preparing exposés, or were known to hold damaging information — and died before their accounts were fully published:
 
-- **[Isaac Kappy](Isaac_Kappy.md)** — Actor who publicly named Hollywood figures as pedophiles in 2018, said "if I die, it wasn't suicide," fell from an Arizona bridge in May 2019
+- **[Isaac Kappy](/intelligence-service-murders/Details/Isaac_Kappy/)** — Actor who publicly named Hollywood figures as pedophiles in 2018, said "if I die, it wasn't suicide," fell from an Arizona bridge in May 2019
 - **[Chris Cornell](Chris_Cornell.md)** — Musician who backed a child trafficking documentary, found hanged in his hotel room in May 2017; his wife disputes the suicide ruling
 - **[Chester Bennington](Chester_Bennington.md)** — Close friend of Cornell, found hanged in July 2017 on what would have been Cornell's birthday, same method
 - **[Avicii (Tim Bergling)](Avicii_Tim_Bergling.md)** — Music producer who was working on a documentary about child sex trafficking, died in Oman at age 28 in 2018
@@ -157,7 +157,7 @@ Arquette's case sits within a documented cluster of entertainment industry figur
 
 ## See Also
 
-- [Isaac Kappy](Isaac_Kappy.md) — Actor who publicly named Hollywood pedophiles, fell from a bridge
+- [Isaac Kappy](/intelligence-service-murders/Details/Isaac_Kappy/) — Actor who publicly named Hollywood pedophiles, fell from a bridge
 - [Chris Cornell](Chris_Cornell.md) — Musician supporting trafficking documentary, found hanged
 - [Chester Bennington](Chester_Bennington.md) — Found hanged on Cornell's birthday, same method
 - [Avicii (Tim Bergling)](Avicii_Tim_Bergling.md) — Worked on trafficking documentary, died at 28
@@ -170,7 +170,7 @@ Arquette's case sits within a documented cluster of entertainment industry figur
 ## Other Shocking Stories
 
 - [Nancy Schaefer](Nancy_Schaefer.mdx): Georgia state senator who exposed CPS child trafficking. Shot in the back while asleep. The gun had no traceable ownership.
-- [Isaac Kappy](Isaac_Kappy.md): Named Hollywood executives as pedophiles on camera. Said if he died, it wasn't suicide. Fell from a bridge.
+- [Isaac Kappy](/intelligence-service-murders/Details/Isaac_Kappy/): Named Hollywood executives as pedophiles on camera. Said if he died, it wasn't suicide. Fell from a bridge.
 - [Tracy Twyman](Tracy_Twyman.md): Picked up another researcher's work on elite pedophilia. Left a dead man's switch. Found dead at home.
 - [Natacha Jaitt](Natacha_Jaitt.md): Argentine model who named powerful pedophiles on live television. Found dead at a party months later.
 

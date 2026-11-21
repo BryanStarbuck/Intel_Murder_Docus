@@ -264,7 +264,7 @@ Cornell's foundation's anti-trafficking work, while real and documented, does no
 - [Chester Bennington](Chester_Bennington.md): Cornell's closest friend. Found hanged. Died on Cornell's birthday. Two months apart. Same method.
 - [Mark Middleton](Mark_Middleton.md): Clinton aide who signed Epstein into the White House. Found hanged from a tree AND shot in the chest.
 - [Jeffrey Epstein](Jeffrey_Epstein.md): 30-year trafficking and blackmail operation targeting world leaders. Hanged in federal custody the night before key witnesses testified.
-- [Isaac Kappy](Isaac_Kappy.md): Actor who publicly named Hollywood figures as pedophiles on social media. Pushed from a bridge in Arizona at 42.
+- [Isaac Kappy](/intelligence-service-murders/Details/Isaac_Kappy/): Actor who publicly named Hollywood figures as pedophiles on social media. Pushed from a bridge in Arizona at 42.
 
 ## Sources
 

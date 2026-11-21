@@ -318,7 +318,7 @@ A dormant X account @diamondcircles still carries the name "Janet Ossebaard" and
 - [Nancy Schaefer](Nancy_Schaefer.mdx) — Georgia state senator who exposed CPS child trafficking. Shot in back.
 - [Jeffrey Epstein](Jeffrey_Epstein.md) — The central figure in the trafficking network Ossebaard's documentaries examined.
 - [Ghislaine Maxwell](Ghislaine_Maxwell.md) — Convicted of sex-trafficking a minor; Ossebaard's series discussed the Epstein-Maxwell operation.
-- [Seth Rich](Seth_Rich.md) — DNC staffer whose murder Ossebaard cited in Part 1; van Erp notes the WikiLeaks-leak claim is contradicted by official findings.
+- [Seth Rich](/intelligence-service-murders/Details/Seth_Rich/) — DNC staffer whose murder Ossebaard cited in Part 1; van Erp notes the WikiLeaks-leak claim is contradicted by official findings.
 
 ## Other Shocking Stories
 

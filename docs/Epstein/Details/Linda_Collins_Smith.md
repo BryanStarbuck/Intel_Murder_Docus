@@ -195,14 +195,14 @@ No direct, verbatim public quotes from Collins-Smith herself about exposing a sp
 - [Jonathan Nichols](Jonathan_Nichols.md) — Former Oklahoma state senator who authored child safety legislation; found shot dead the day after Collins-Smith's body was discovered
 - [Nancy Schaefer](Nancy_Schaefer.mdx) — Former Georgia state senator who published a detailed report on CPS corruption; found dead with her husband in 2010
 - [Monica Petersen](Monica_Petersen.md) — Human trafficking researcher who died in Haiti while investigating Clinton Foundation operations
-- [Jenny Moore](Jenny_Moore.md) — Journalist who submitted child abuse allegations to the FBI and died four months later
+- [Jenny Moore](/intelligence-service-murders/Details/Jenny_Moore/) — Journalist who submitted child abuse allegations to the FBI and died four months later
 
 ## Other Shocking Stories
 
 - [Jonathan Nichols](Jonathan_Nichols.md): Former Oklahoma senator who championed child safety legislation; found shot dead the same week as Collins-Smith.
 - [Nancy Schaefer](Nancy_Schaefer.mdx): Georgia state senator who spent four years documenting CPS corruption; found shot dead with her husband.
 - [Natacha Jaitt](Natacha_Jaitt.md): Argentine model who publicly named politicians and priests as pedophiles; said "I won't commit suicide" — found dead months later.
-- [Isaac Kappy](Isaac_Kappy.md): Actor who publicly named Hollywood figures as pedophiles before dying on an Arizona highway at 42.
+- [Isaac Kappy](/intelligence-service-murders/Details/Isaac_Kappy/): Actor who publicly named Hollywood figures as pedophiles before dying on an Arizona highway at 42.
 
 ## Sources
 

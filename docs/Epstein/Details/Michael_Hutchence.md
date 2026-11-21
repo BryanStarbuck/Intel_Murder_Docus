@@ -215,7 +215,7 @@ Helena Christensen's reasons for not publicly disclosing the brain injury for 22
 - [Peaches Geldof](Peaches_Geldof.md): Named Ian Watkins's co-conspirators publicly. Dead of 61%-pure heroin five months later. Supplier never found.
 - [Chester Bennington](Chester_Bennington.md): Said he'd been sexually abused as a child. Found hanged on Chris Cornell's birthday.
 - [Natacha Jaitt](Natacha_Jaitt.md): Named elite pedophiles on live television. Tweeted "I will not commit suicide." Dead within months.
-- [Isaac Kappy](Isaac_Kappy.md): Said on camera: "If I die, it wasn't suicide." Two months later, fell from a bridge in Arizona.
+- [Isaac Kappy](/intelligence-service-murders/Details/Isaac_Kappy/): Said on camera: "If I die, it wasn't suicide." Two months later, fell from a bridge in Arizona.
 
 ## Sources
 
