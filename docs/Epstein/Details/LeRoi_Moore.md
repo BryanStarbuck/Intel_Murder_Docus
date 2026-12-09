@@ -129,6 +129,7 @@ LeRoi Moore's contributions to the Charlottesville community were genuine and su
 
 ## See Also
 
+- [The Silent Children](../silent_children.md) — Full page on the child-trafficking documentary project, everyone involved, the claims and the denials
 - [Chris Cornell](Chris_Cornell.md) — Soundgarden vocalist, found hanged 2017, linked to anti-trafficking work and documentary
 - [Chester Bennington](Chester_Bennington.md) — Linkin Park vocalist, found hanged 2017, Cornell's close friend
 - [Avicii (Tim Bergling)](Avicii_Tim_Bergling.md) — EDM producer who worked on a trafficking documentary; died 2018 in Oman
