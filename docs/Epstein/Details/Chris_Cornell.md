@@ -91,7 +91,7 @@ This is not a conspiracy theory. It is Vicky Cornell's genuine, stated belief, s
 
 ### The Lawsuit
 
-In 2018, the Cornell family filed a lawsuit in Los Angeles Superior Court against Cornell's physician, Dr. Robert Koblin, alleging that Koblin's prescribing practices for lorazepam — and his failure to adequately monitor Cornell's use — led to the impairment that resulted in his death. The suit alleged negligence in the management of a drug with known risks including impaired judgment and paradoxical aggression. The lawsuit was settled, with terms undisclosed.
+In 2018, the Cornell family filed a lawsuit in Los Angeles Superior Court against Cornell's physician, Dr. Robert Koblin, alleging that Koblin's prescribing practices for lorazepam — and his failure to adequately monitor Cornell's use — led to the impairment that resulted in his death. The suit alleged negligence in the management of a drug with known risks including impaired judgment and paradoxical aggression. The suit, filed in November 2018, alleged Koblin prescribed Cornell more than 940 doses of lorazepam between September 2015 and his death. Koblin denied wrongdoing. The lawsuit was settled, with terms undisclosed.
 
 ## The Chris and Vicky Cornell Foundation — Anti-Trafficking Work
 
@@ -114,13 +114,19 @@ Social media posts have claimed the foundation's international work — particul
 
 ## The "Silent Children" Documentary — What Is Actually Known
 
+*Full page: **[The Silent Children](../silent_children.md)** — every person involved, every claim, and every denial.*
+
 A documentary project called *The Silent Children* was announced around 2009, described as a proposed feature documentary aiming to "expose the truths of child sexploitation and human trafficking." The project was to be directed by Dean Karr and produced by Lisa Beane and Arthur Gorson. A teaser trailer was released.
 
-Social media posts widely claimed that Cornell was the main financial backer of this film and that his death (and those of Chester Bennington, Avicii, and Anthony Bourdain) was connected to the documentary. These claims went viral.
+The project was originated by Lisa Beane and Dave Matthews Band saxophonist [LeRoi Moore](LeRoi_Moore.md), who died in 2008; its production company was JellyBeane Productions LLC, and an ~11-minute promo was released in August 2011. Its producer has described it as "a documentary about child trafficking, especially in countries where the authorities might have been in league with the traffickers."
+
+Social media posts widely claimed that Cornell was the main financial backer of this film and that his death (and those of Chester Bennington, Avicii, and Anthony Bourdain) was connected to the documentary. These claims went viral. One widely shared 2020 account states: "Chris Cornell joined Leroy and Lisa as a financial backer to the project," and that Chester Bennington "joined as a collaborator." All four men died within roughly 13 months.
 
 **What fact-checkers found:** A spokesperson for the project stated that Cornell, Bennington, Avicii, and Bourdain "played no part in the production of 'Silent Children'" and were "not related to the film project in any manner." The production company, JellyBeane Productions LLC, was dissolved on January 9, 2017 — before Cornell's death. Reuters, PolitiFact, and other outlets published fact-checks concluding the celebrity connection claim was false.
 
 **What Vicky Cornell herself said:** On August 25, 2020, Vicky Cornell posted on X/Twitter linking to a Reuters fact-check of the claim, writing: "FROM THE WORLDS MOST TRUSTED NEWS SOURCE Fact check: Avicii, Bennington, Cornell and Bourdain were not working on a child sex trafficking documentary and did not take their own lives." Vicky Cornell, who disputes the suicide ruling in every other respect, specifically denied the Silent Children connection.
+
+**Open points:** The producer, Arthur Gorson, has given two different end dates — "totally abandoned by 2015" (Lead Stories, 2023) and, via a spokesperson to Reuters, "shelved in 2017." His denials speak for the production; no public statement from co-originator Lisa Beane about the four celebrities appears in the fact-checks.
 
 **What remains true:** Cornell's foundation did active anti-trafficking work. He did care deeply about child protection. He was working in those spaces. The specific documentary claim is disputed and denied by the people most closely involved.
 
@@ -174,6 +180,15 @@ The similarities:
 - **Bennington's death date**: Fell exactly on what would have been Cornell's 53rd birthday
 
 Bennington's widow, Talinda Bennington, stated that Chester's suicide was "a complete surprise." Like Vicky Cornell, Talinda Bennington emphasized the absence of warning signs.
+
+### What Happened After Bennington's Death
+
+The questions around Cornell's closest friend did not end in 2017. Full detail is on [Chester Bennington](Chester_Bennington.md):
+
+- **A government employee had invaded Bennington's private life.** In 2007 it was revealed that Devon Lynn Townsend, a computer technologist at **Sandia National Laboratories** — a government nuclear weapons research facility — who reportedly held Q-level security clearance, had used government workplace computers from January to November 2006 to access Bennington's private emails, personal photographs, recording contract, phone records and information about his family and friends. The investigation reportedly involved the Department of Energy, the U.S. Secret Service and the Defense Criminal Investigative Service. She pleaded guilty to three federal felonies and was sentenced in 2008 to two years in prison. Online investigators argue she was not merely an obsessed fan and attribute the surveillance to Bennington's anti-trafficking work.
+- **Bennington was an anti-trafficking supporter, like Cornell.** Former Orange County District Attorney Tony Rackauckas called Bennington "one of the pioneering supporters in OCDA's fight against human trafficking and exploitation." Bennington came from a law enforcement family: his father was an Arizona police detective who investigated child-sex crimes, and his brother also worked in law enforcement.
+- **Bennington's son never saw a body.** Jaime Bennington says: "I never saw a body, never saw the ashes, I actually don't know if he died." He has been widely quoted saying his father "was killed by something or someone for some purpose," states that his father "did not die the way they said he did," and has conducted his own investigation. Chester's mother, Susan Eubanks, said in 2020: "I don't believe Chester killed himself."
+- **Linkin Park's new singer.** In September 2024 Linkin Park returned with vocalist Emily Armstrong, who was raised within Scientology; her mother, Gail Armstrong, has been linked by reports to Scientology's Office of Special Affairs — its intelligence-gathering, investigations, legal and public-relations department. Scientology's founder, L. Ron Hubbard, was a former U.S. Navy officer. Armstrong has said she "misjudged" Danny Masterson, whose 2020 court appearance she attended; neither she nor her mother has been accused of any role in either death. Jaime Bennington publicly criticized the band's choice.
 
 The probability that a close friend would die by the exact same method on your birthday, two months after your own death, is extremely low by chance. No investigation has established a connection beyond coincidence. But the coincidence is extraordinary.
 
@@ -252,6 +267,8 @@ Cornell's foundation's anti-trafficking work, while real and documented, does no
 ## See Also
 
 - [Chester Bennington](Chester_Bennington.md) — Close friend; died by hanging exactly two months later on Cornell's birthday
+- [The Silent Children](../silent_children.md) — The child-trafficking documentary Cornell is alleged to have backed
+- [LeRoi Moore](LeRoi_Moore.md) — Co-originator of *The Silent Children*; died 2008
 - [Anthony Bourdain](Anthony_Bourdain.md) — 2017–2018 death cluster; died by hanging June 2018
 - [Avicii (Tim Bergling)](Avicii_Tim_Bergling.md) — 2017–2018 death cluster; created trafficking-awareness music video
 - [Kate Spade](Kate_Spade.md) — 2017–2018 death cluster; died by hanging June 2018

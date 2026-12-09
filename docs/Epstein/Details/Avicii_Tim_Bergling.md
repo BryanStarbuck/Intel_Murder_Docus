@@ -140,6 +140,7 @@ These narratives originate in X communities and are not independently verified. 
 
 ## See Also
 
+- [The Silent Children](../silent_children.md) — Full page on the child-trafficking documentary project, everyone involved, the claims and the denials
 - [Chris Cornell](Chris_Cornell.md) — 2017 death; alleged trafficking documentary connection; hanging
 - [Chester Bennington](Chester_Bennington.md) — July 2017 death, two months after Cornell; hanging
 - [Anthony Bourdain](Anthony_Bourdain.md) — June 2018 death, weeks after Avicii; hanging

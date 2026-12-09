@@ -205,6 +205,7 @@ A 2021 documentary, *Roadrunner: A Film About Anthony Bourdain*, directed by Mor
 
 ## See Also
 
+- [The Silent Children](../silent_children.md) — Full page on the child-trafficking documentary project, everyone involved, the claims and the denials
 - [Kate Spade](Kate_Spade.md) — Fashion designer found hanged three days before Bourdain; family disputed suicide ruling
 - [Chris Cornell](Chris_Cornell.md) — 2017–2018 death cluster; hanging death, wife disputed suicide
 - [Chester Bennington](Chester_Bennington.md) — 2017–2018 death cluster; hanging death on Cornell's birthday
