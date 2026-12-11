@@ -136,6 +136,57 @@ export default function Home(): React.ReactElement {
                 </p>
                 <hr />
 
+                <h2>Havana Syndrome</h2>
+                <p>
+                  <strong>Victims and their families</strong> |{' '}
+                  <Link to="/havana-syndrome/">View Full Investigation</Link>
+                </p>
+                <p>
+                  Directed-energy attacks on Americans: brain injuries, neurological episodes and
+                  heart abnormalities. The pattern: a famous American speaks out, and then the attacks
+                  reach his wife and family.
+                </p>
+                <p><strong>Victims:</strong></p>
+                <ul>
+                  <li>
+                    <Link to="/havana-syndrome/Details/Joe_Kent">Joe Kent and his wife Heather</Link>{' '}
+                    — Former counterterrorism chief resigned over the Iran war; his wife was then hospitalized again and again with Havana Syndrome episodes
+                  </li>
+                  <li>
+                    <Link to="/havana-syndrome/Details/Kevin_Shipp">Kevin Shipp and his wife</Link>{' '}
+                    — CIA whistleblower; he and his wife hit with the same symptoms at the same moment
+                  </li>
+                  <li>
+                    <Link to="/havana-syndrome/Details/William_Binney">Bill Binney and his wife</Link>{' '}
+                    — NSA whistleblower says drones over his Maryland home punched holes in the shielding above him
+                  </li>
+                  <li>
+                    <Link to="/havana-syndrome/Details/Tulsi_Gabbard">Tulsi Gabbard's family</Link>{' '}
+                    — The DNI who reopened the Havana Syndrome cover-up; her husband was struck with a rare bone cancer and she resigned
+                  </li>
+                  <li>
+                    <Link to="/havana-syndrome/Details/Marc_Polymeropoulos">Marc Polymeropoulos</Link>{' '}
+                    — CIA officer hit in a Moscow hotel; the CIA refused him care for three years
+                  </li>
+                </ul>
+                <p>
+                  <Link
+                    to="/havana-syndrome/"
+                    style={{
+                      display: 'inline-block',
+                      padding: '0.5rem 1.25rem',
+                      background: 'var(--ifm-color-primary)',
+                      color: '#fff',
+                      borderRadius: '4px',
+                      fontWeight: 600,
+                      textDecoration: 'none',
+                    }}
+                  >
+                    View Full Investigation
+                  </Link>
+                </p>
+                <hr />
+
                 <div style={{ textAlign: 'center', margin: '1.5rem 0' }}>
                   <Link
                     to="/ipfs"

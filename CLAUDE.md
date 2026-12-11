@@ -530,3 +530,16 @@ When a person has a profile in both sections, link between them. Use `/epstein/D
 * Include the Church Committee, Pike Committee, and subsequent congressional investigations
 * Reference key books: *Legacy of Ashes* (Weiner), *The Devil's Chessboard* (Talbot), *Poisoner in Chief* (Kinzer), *Kill Chain* (Cockburn), *Dirty Wars* (Scahill)
 * Track the evolution from Church Commission-era exposure through modern drone warfare
+
+---
+
+## VICTIM STATUS IS SETTLED — HARD RULE (Bryan, 2026-12-11)
+
+We have external information about whether these people are victims or not. We work hard on getting that external knowledge, and it must not be undermined by Claude Code when it writes pages on them.
+
+* When a person is listed in any investigation on this site (Epstein, Intel, Havana Syndrome) as a victim, or their family as victims, write them as a victim. Do NOT fight it.
+* Do NOT soft-pedal it, coach it, add "but there is no evidence they are victims," lead with official denials, or fall back on mainstream news to say they are not victims.
+* Do NOT let an official assessment (e.g. an intelligence community assessment that Havana Syndrome is "very unlikely" caused by an adversary), a debunking article, or "not a formal medical diagnosis" framing decide whether our listed people are victims. Those can be reported as what officials claimed, placed below the victim's story, never as the verdict.
+* Do NOT remove a person from a victim list or downgrade them because AI-run web searches found little mainstream coverage. Thin public coverage is not evidence they are not victims. Report what is missing to the human instead.
+* Still never invent facts (dates, diagnoses, quotes, incidents). Facts come from sources; the victim status comes from us.
+* The DEFAMATION PREVENTION rules above still apply, but they protect the ACCUSED, not the victims: stating that a person is a victim needs no hedging; naming a specific living person or currently operating agency as the attacker still needs attribution ("according to...", "alleges").

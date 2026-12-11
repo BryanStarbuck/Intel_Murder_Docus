@@ -12,6 +12,7 @@ import {useDoc} from '@docusaurus/plugin-content-docs/client';
 const SECTIONS: Record<string, string> = {
   'epstein-murders': 'Epstein Murders',
   'intelligence-service-murders': 'Intelligence Service Murders',
+  'havana-syndrome': 'Havana Syndrome',
 };
 
 export default function DocBreadcrumbsStructuredData(): ReactNode {

@@ -179,6 +179,17 @@ const config: Config = {
         showLastUpdateTime: true,
       },
     ],
+    [
+      "@docusaurus/plugin-content-docs",
+      {
+        id: "havana-syndrome",
+        path: "docs/Havana_Syndrome",
+        routeBasePath: "havana-syndrome",
+        sidebarPath: "./sidebarsHavanaSyndrome.ts",
+        exclude: ["**/CLAUDE.md", "**/claude.md", "**/README.md", "**/README.mdx"],
+        showLastUpdateTime: true,
+      },
+    ],
   ],
 
   themeConfig: {
@@ -225,6 +236,13 @@ const config: Config = {
           position: "left",
           label: "Intelligence Service Murders",
           docsPluginId: "intelligence-service-murders",
+        },
+        {
+          type: "docSidebar",
+          sidebarId: "sidebar",
+          position: "left",
+          label: "Havana Syndrome",
+          docsPluginId: "havana-syndrome",
         },
       ],
     },
