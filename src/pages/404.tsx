@@ -17,13 +17,16 @@ export default function NotFound(): React.ReactElement {
           <h2>Continue investigating</h2>
           <ul>
             <li>
-              <Link to="/">Home</Link> — overview of both investigations
+              <Link to="/">Home</Link> — overview of all three investigations
             </li>
             <li>
               <Link to="/epstein-murders/">Epstein Murders</Link> — 110+ profiles of deaths connected to the Jeffrey Epstein network
             </li>
             <li>
               <Link to="/intelligence-service-murders/">Intelligence Service Murders</Link> — 149+ profiles of journalists, scientists, and elected leaders killed by intelligence services
+            </li>
+            <li>
+              <Link to="/havana-syndrome/">Havana Syndrome</Link> — Americans and their families hit with directed-energy attacks: Joe Kent's wife, Kevin Shipp and his wife, Tulsi Gabbard's family, CIA officers and diplomats
             </li>
             <li>
               <a href="https://uapmurders.com/" rel="noopener">UAP Murders (sister site)</a> — UAP, energy systems, and physics investigations
